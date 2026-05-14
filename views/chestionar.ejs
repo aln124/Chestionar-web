@@ -1,0 +1,20 @@
+<h2>Chestionar</h2>
+
+<form action="/rezultat-chestionar" method="post">
+    <% intrebari.forEach((item, index) => { %>
+        <fieldset>
+            <legend><%= index + 1 %>. <%= item.intrebare %></legend>
+
+            <% item.variante.forEach((varianta, i) => { %>
+                <label>
+                    <input type="radio" name="raspuns<%= index %>" value="<%= i %>" required>
+                    <%= varianta %>
+                </label>
+                <br>
+            <% }) %>
+        </fieldset>
+        <br>
+    <% }) %>
+
+    <button type="submit">Trimite răspunsurile</button>
+</form>

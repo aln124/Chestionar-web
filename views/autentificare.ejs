@@ -1,0 +1,25 @@
+<h1>Autentificare</h1>
+
+<p style="color:red">
+    <%= mesajEroare %>
+</p>
+
+<form action="/verificare-autentificare" method="post">
+
+    <label>Utilizator</label>
+    <br>
+    <input type="text" name="utilizator">
+
+    <br><br>
+
+    <label>Parola</label>
+    <br>
+    <input type="password" name="parola">
+
+    <br><br>
+
+    <button type="submit">
+        Autentificare
+    </button>
+
+</form>

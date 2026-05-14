@@ -1,0 +1,52 @@
+[
+  {
+    "intrebare": "Ce piesă vestimentară se poartă de obicei pe partea superioară a corpului?",
+    "variante": ["Pantaloni", "Tricou", "Pantofi", "Fustă"],
+    "corect": 1
+  },
+  {
+    "intrebare": "Ce tip de încălțăminte este potrivit pentru sport?",
+    "variante": ["Tocuri", "Papuci de casă", "Adidași", "Sandale elegante"],
+    "corect": 2
+  },
+  {
+    "intrebare": "Ce articol se poartă pentru a proteja capul de frig?",
+    "variante": ["Căciulă", "Curea", "Șosete", "Mănuși"],
+    "corect": 0
+  },
+  {
+    "intrebare": "Ce haină este potrivită pentru ploaie?",
+    "variante": ["Palton de lână", "Geacă impermeabilă", "Tricou", "Vestă subțire"],
+    "corect": 1
+  },
+  {
+    "intrebare": "Ce accesoriu se folosește pentru a ține pantalonii?",
+    "variante": ["Eșarfă", "Curea", "Cravată", "Pălărie"],
+    "corect": 1
+  },
+  {
+    "intrebare": "Ce articol vestimentar este specific sezonului rece?",
+    "variante": ["Costum de baie", "Pulover", "Maiou", "Șlapi"],
+    "corect": 1
+  },
+  {
+    "intrebare": "Ce se poartă de obicei la o ocazie elegantă?",
+    "variante": ["Pijama", "Trening", "Costum", "Șort de plajă"],
+    "corect": 2
+  },
+  {
+    "intrebare": "Ce articol se poartă pe mâini iarna?",
+    "variante": ["Mănuși", "Șosete", "Ochelari", "Curea"],
+    "corect": 0
+  },
+  {
+    "intrebare": "Ce piesă vestimentară poate fi purtată peste cămașă la costum?",
+    "variante": ["Vestă", "Papuci", "Șapcă", "Șort"],
+    "corect": 0
+  },
+  {
+    "intrebare": "Ce articol vestimentar este folosit pentru dormit?",
+    "variante": ["Pijama", "Palton", "Sacou", "Blugi"],
+    "corect": 0
+  }
+]

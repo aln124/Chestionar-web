@@ -1,0 +1,21 @@
+<h1>Bine ai venit!</h1>
+
+<% if(utilizator) { %>
+
+    <h2>
+        Autentificat ca
+        <%= utilizator.prenume %>
+        <%= utilizator.nume %>
+    </h2>
+
+    <a href="/logout">Logout</a>
+
+<% } else { %>
+
+    <a href="/autentificare">Autentificare</a>
+
+<% } %>
+
+<br><br>
+
+<a href="/chestionar">Chestionar</a>
